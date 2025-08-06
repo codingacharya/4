@@ -1,0 +1,51 @@
+Ticket ID,User,Complaint,Category,Priority,Status,Assigned To,Notification Sent,Escalated,Timestamp
+a67c0b50,Ethan,Need urgent help with installation.,General,High,Under Review,Agent_Sara,Yes,Yes,2025-08-02 11:45:37
+b3ec1d57,Bob,Wifi speed is too slow since last week.,Technical,Medium,Resolved,Agent_John,No,No,2025-08-04 11:45:37
+622d7a5e,Alice,Refund not processed even after confirmation.,Billing,Low,In Progress,Agent_Emily,Yes,No,2025-08-04 11:45:37
+38398c5e,Charlie,Refund not processed even after confirmation.,Billing,Low,Resolved,Agent_John,No,No,2025-08-04 11:45:37
+d70488ed,Alice,App crashes frequently when I try to log in.,Software,Medium,In Progress,Agent_Raj,No,No,2025-07-27 11:45:37
+21bb2bac,Bob,Chatbot gave wrong response multiple times.,General,Low,Registered,,Yes,No,2025-07-27 11:45:37
+524cb4e6,Charlie,Need urgent help with installation.,General,High,Under Review,Agent_John,Yes,Yes,2025-08-04 11:45:37
+3e7132fd,Charlie,"Service outage in my area, fix urgently!",Service,High,Under Review,Agent_Emily,Yes,Yes,2025-07-30 11:45:37
+eb585219,Charlie,Need urgent help with installation.,General,High,Resolved,Agent_John,Yes,No,2025-07-29 11:45:37
+969d1c62,Diana,Why is my bill higher this month?,Billing,Low,Registered,,No,No,2025-07-31 11:45:37
+5bfcdb51,Alice,I'm facing frequent disconnections in the internet.,Technical,Low,Under Review,Agent_Emily,No,No,2025-07-30 11:45:37
+58e5ffd2,Ethan,Refund not processed even after confirmation.,Billing,Low,Registered,,Yes,No,2025-08-02 11:45:37
+6b636b1a,Alice,I'm facing frequent disconnections in the internet.,Technical,Low,In Progress,Agent_Emily,No,No,2025-08-03 11:45:37
+c5c17e06,Charlie,App crashes frequently when I try to log in.,Software,Medium,Under Review,Agent_Emily,No,No,2025-07-29 11:45:37
+9adae067,Diana,"Service outage in my area, fix urgently!",Service,High,Resolved,Agent_Emily,Yes,No,2025-07-31 11:45:37
+6b5cec77,Ethan,Need urgent help with installation.,General,High,In Progress,Agent_Emily,Yes,Yes,2025-07-29 11:45:37
+a1100a72,Charlie,No response from support team yet.,General,Low,Under Review,Agent_Emily,No,No,2025-07-29 11:45:37
+af3cfdf0,Diana,Refund not processed even after confirmation.,Billing,Low,In Progress,Agent_Emily,Yes,No,2025-08-02 11:45:37
+c9efbf8b,Diana,Need help with account login. Not urgent.,Software,High,Registered,,No,Yes,2025-07-30 11:45:37
+490899f5,Diana,Need urgent help with installation.,General,High,Resolved,Agent_Sara,No,No,2025-07-27 11:45:37
+f3fea771,Alice,Need help with account login. Not urgent.,Software,High,In Progress,Agent_Raj,No,Yes,2025-07-27 11:45:37
+76ede34b,Alice,App crashes frequently when I try to log in.,Software,Medium,Resolved,Agent_Sara,Yes,No,2025-08-04 11:45:37
+c00bc83f,Bob,No response from support team yet.,General,Low,Under Review,Agent_Emily,No,No,2025-08-04 11:45:37
+6099007a,Alice,"Service outage in my area, fix urgently!",Service,High,Registered,,Yes,Yes,2025-08-05 11:45:37
+83bc0076,Diana,"The technician did not arrive on time, bad service.",Service,Low,Resolved,Agent_Raj,Yes,No,2025-08-04 11:45:37
+1aa3723b,Alice,No response from support team yet.,General,Low,Resolved,Agent_Raj,Yes,No,2025-07-27 11:45:37
+e1d9b78e,Alice,I'm facing frequent disconnections in the internet.,Technical,Low,Under Review,Agent_John,No,No,2025-07-27 11:45:37
+44bfab0a,Charlie,Equipment delivered is faulty.,General,Low,In Progress,Agent_John,No,No,2025-08-06 11:45:37
+94fca1f1,Alice,"My internet is not working properly, please fix it immediately.",Technical,High,In Progress,Agent_John,Yes,Yes,2025-07-29 11:45:37
+ab25c750,Alice,No response from support team yet.,General,Low,Registered,,No,No,2025-07-28 11:45:37
+ac4abd8c,Diana,Need help with account login. Not urgent.,Software,High,Under Review,Agent_Sara,No,Yes,2025-08-05 11:45:37
+47f1a4d6,Charlie,"Service outage in my area, fix urgently!",Service,High,In Progress,Agent_Sara,No,Yes,2025-08-03 11:45:37
+0507aada,Bob,No response from support team yet.,General,Low,Registered,,Yes,No,2025-07-27 11:45:37
+53471b55,Charlie,Why is my bill higher this month?,Billing,Low,Resolved,Agent_Emily,Yes,No,2025-08-04 11:45:37
+16c0a94d,Ethan,Payment was deducted but not reflected.,Billing,Low,Registered,,Yes,No,2025-08-03 11:45:37
+6acd024b,Diana,I have an issue with my last bill. The amount is incorrect.,Billing,Medium,In Progress,Agent_Sara,Yes,No,2025-07-27 11:45:37
+31b4fd24,Charlie,No response from support team yet.,General,Low,Resolved,Agent_Emily,Yes,No,2025-08-02 11:45:37
+c4c410e7,Alice,Why is my bill higher this month?,Billing,Low,Under Review,Agent_Raj,No,No,2025-07-27 11:45:37
+81696935,Diana,Equipment delivered is faulty.,General,Low,Resolved,Agent_Emily,Yes,No,2025-07-31 11:45:37
+c07be475,Charlie,Payment was deducted but not reflected.,Billing,Low,In Progress,Agent_Sara,Yes,No,2025-08-02 11:45:37
+6b5794a7,Bob,Wifi speed is too slow since last week.,Technical,Medium,In Progress,Agent_Sara,No,No,2025-07-30 11:45:37
+9c7c8896,Bob,"The technician did not arrive on time, bad service.",Service,Low,Under Review,Agent_Emily,Yes,No,2025-08-03 11:45:37
+69fb8218,Charlie,Wifi speed is too slow since last week.,Technical,Medium,Under Review,Agent_Emily,Yes,No,2025-08-05 11:45:37
+1bcc2087,Diana,Refund not processed even after confirmation.,Billing,Low,In Progress,Agent_John,Yes,No,2025-07-29 11:45:37
+b4b6cb02,Diana,I have an issue with my last bill. The amount is incorrect.,Billing,Medium,Under Review,Agent_John,Yes,No,2025-07-31 11:45:37
+abdaaaf5,Diana,Chatbot gave wrong response multiple times.,General,Low,In Progress,Agent_Sara,Yes,No,2025-08-01 11:45:37
+f7fd0862,Charlie,"Service outage in my area, fix urgently!",Service,High,Resolved,Agent_Emily,Yes,No,2025-07-27 11:45:37
+67a3be7f,Ethan,Need help with account login. Not urgent.,Software,High,Under Review,Agent_John,Yes,Yes,2025-08-04 11:45:37
+b31b8d86,Bob,App crashes frequently when I try to log in.,Software,Medium,Under Review,Agent_John,Yes,No,2025-08-05 11:45:37
+538b240e,Diana,No response from support team yet.,General,Low,Resolved,Agent_Raj,Yes,No,2025-08-03 11:45:37

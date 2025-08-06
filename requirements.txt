@@ -1,0 +1,26 @@
+# Core libraries
+streamlit==1.35.0
+pandas==2.2.2
+numpy==1.26.4
+
+# For chatbot integration (if using Rasa locally)
+rasa==3.6.18
+spacy==3.7.4
+scikit-learn==1.4.2
+
+# NLP tools (if required for intent classification or keyword extraction)
+nltk==3.8.1
+textblob==0.18.0
+
+# Optional: Email/SMS notifications
+smtplib3==1.0.4
+twilio==9.0.3
+
+# Optional: MongoDB or SQL database (choose one based on your DB)
+pymongo==4.6.3
+mysql-connector-python==8.4.0
+sqlalchemy==2.0.30
+
+# For plotting/visuals in Streamlit
+matplotlib==3.8.4
+plotly==5.22.0
